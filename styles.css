@@ -1,0 +1,306 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #9FFA5A 0%, #179485 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.screen {
+    width: 100%;
+    max-width: 600px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Auth Screen */
+.auth-container {
+    background: white;
+    border-radius: 24px;
+    padding: 48px 32px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+.icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+.auth-container h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+#auth-subtitle {
+    color: #666;
+    margin-bottom: 32px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #8d2828;
+}
+
+.error-message {
+    color: #ef4444;
+    font-size: 14px;
+    margin-bottom: 16px;
+    min-height: 20px;
+}
+
+.primary-btn {
+    width: 100%;
+    padding: 16px;
+    background: #8f1313;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.primary-btn:hover {
+    background: #8d2828;
+}
+
+.toggle-auth {
+    margin-top: 16px;
+}
+
+.link-btn {
+    background: none;
+    border: none;
+    color: #8d2828;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.link-btn:hover {
+    text-decoration: underline;
+}
+
+/* Counter Screen */
+.counter-container {
+    background: white;
+    border-radius: 32px;
+    padding: 32px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+}
+
+.user-icon {
+    font-size: 20px;
+}
+
+.logout-btn {
+    padding: 8px 16px;
+    background: #f3f4f6;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.logout-btn:hover {
+    background: #e5e7eb;
+}
+
+.counter-display {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.count-number {
+    font-size: 96px;
+    font-weight: bold;
+    color: #667eea;
+    line-height: 1;
+    margin-bottom: 16px;
+}
+
+.goal-text {
+    font-size: 20px;
+    color: #666;
+    margin-bottom: 16px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 16px;
+    background: #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #667eea;
+    border-radius: 8px;
+    transition: width 0.3s ease;
+    width: 0%;
+}
+
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+}
+
+@media (min-width: 480px) {
+    .button-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.counter-btn {
+    padding: 48px 24px;
+    border: none;
+    border-radius: 16px;
+    font-size: 36px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.counter-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.counter-btn:active {
+    transform: scale(0.95);
+}
+
+.counter-btn.green {
+    background: #10b981;
+}
+
+.counter-btn.blue {
+    background: #3b82f6;
+}
+
+.counter-btn.purple {
+    background: #8b5cf6;
+}
+
+.counter-btn.pink {
+    background: #ec4899;
+}
+
+.counter-btn.red {
+    background: #8d2828;
+}
+
+.counter-btn.gray {
+    background: #6b7280;
+}
+
+/* Celebration Modal */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white;
+    padding: 64px 48px;
+    border-radius: 24px;
+    text-align: center;
+    animation: bounce 0.5s ease;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+.celebration-emoji {
+    font-size: 96px;
+    margin-bottom: 16px;
+}
+
+.modal-content h2 {
+    font-size: 36px;
+    color: #8d2828;
+    margin-bottom: 8px;
+}
+
+.modal-content p {
+    font-size: 20px;
+    color: #666;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+    .count-number {
+        font-size: 72px;
+    }
+    
+    .counter-btn {
+        padding: 36px 16px;
+        font-size: 28px;
+    }
+}

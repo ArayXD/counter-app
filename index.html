@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Counter App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Authentication Screen -->
+    <div id="auth-screen" class="screen">
+        <div class="auth-container">
+            <div class="icon">👤</div>
+            <h1>Counter App</h1>
+            <p id="auth-subtitle">Login to your account</p>
+            
+            <div class="input-group">
+                <label>Email</label>
+                <input type="email" id="email" placeholder="Enter your email">
+            </div>
+            
+            <div class="input-group">
+                <label>Password</label>
+                <input type="password" id="password" placeholder="Enter your password">
+            </div>
+            
+            <div id="auth-error" class="error-message"></div>
+            
+            <button id="auth-btn" class="primary-btn">Login</button>
+            
+            <div class="toggle-auth">
+                <button id="toggle-btn" class="link-btn">Don't have an account? Sign up</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Counter Screen -->
+    <div id="counter-screen" class="screen hidden">
+        <div class="counter-container">
+            <div class="header">
+                <div class="user-info">
+                    <span class="user-icon">👤</span>
+                    <span id="user-email"></span>
+                </div>
+                <button id="logout-btn" class="logout-btn">Logout</button>
+            </div>
+            
+            <div class="counter-display">
+                <div class="count-number" id="count">0</div>
+                <div class="goal-text">Goal: 500</div>
+                <div class="progress-bar">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+            </div>
+            
+            <div class="button-grid">
+                <button class="counter-btn green" data-value="1">+1</button>
+                <button class="counter-btn blue" data-value="10">+10</button>
+                <button class="counter-btn purple" data-value="50">+50</button>
+                <button class="counter-btn pink" data-value="100">+100</button>
+                <button class="counter-btn red" data-value="-1">-1</button>
+                <button class="counter-btn gray" id="clear-btn">Clear</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Celebration Modal -->
+    <div id="celebration-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="celebration-emoji">🎉</div>
+            <h2>Goal Reached!</h2>
+            <p>Resetting counter...</p>
+        </div>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
